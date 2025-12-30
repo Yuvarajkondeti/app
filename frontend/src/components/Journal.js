@@ -79,6 +79,9 @@ export const Journal = ({ token }) => {
               <DialogTitle className="font-serif text-2xl font-semibold text-foreground">
                 Create Journal Entry
               </DialogTitle>
+              <DialogDescription className="text-muted-foreground">
+                Write about your thoughts, feelings, and experiences.
+              </DialogDescription>
             </DialogHeader>
             <div className="space-y-6 py-4">
               <div>
